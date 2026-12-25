@@ -15,3 +15,5 @@ A job gets one answer: every repair that has no rival, written in one call; or t
 `lang/` asks the public compilers, pyright and tsc, and lists the repairs. A report counts as a fault only when it proves one: the code can't be read, a name does not exist, a call has the wrong parts, or a value is not what the contract says. The rest is counted on stderr and left alone.
 
 The tests need `pyright`, and for TypeScript `TYPESCRIPT`, the installed `typescript` package.
+
+`ARCHIMEDES` comes from [Archimedes](https://github.com/andyfunke/archimedes) and `LEGIS` from [Legis](https://github.com/andyfunke/legis) (`skills/legis/scripts`). The engine needs newer versions of both than those published so far: an `archimedes.py` with `fit` (after `f93c200`), and a `contracts_gen.py` that lets every operation be refused (after `606fa97`). With the published ones the tests fail.
